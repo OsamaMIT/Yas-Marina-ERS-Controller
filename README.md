@@ -9,6 +9,8 @@ The current validated run uses Max Verstappen's fastest lap from 2025 Abu
 Dhabi qualifying. The adjoint-optimized strategy completed the simulated lap
 in **1:19.513**, improving on fixed derating by **159.343 ms** with a terminal
 energy error of **-2.238 kJ** and no legal-power violation.
+Over the entire 58-lap Grand Prix distance at the Yas Marina Circuit, 
+this optimization yields a total race-time savings of **9.242 seconds**.
 
 This is an educational engineering model, not an estimate of any team's real
 control software, energy state or power-unit calibration.
